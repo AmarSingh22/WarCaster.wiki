@@ -25,5 +25,5 @@ Wiki Contributor - Adds the spells, subclasses, feats.
 Judges - Looks at the valid competitors for the competition and chooses the winner.
 Pagers - Adds and edits pages to the website, usually if more whitepages are developed
 
-#Search
+# Search
 The navigation bar has a search feature that allows to search any instance of a word in all custom posts. 
