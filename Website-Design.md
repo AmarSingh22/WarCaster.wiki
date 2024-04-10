@@ -7,7 +7,7 @@ The default 2020 theme was chosen both for its style and its ease of use. The Wo
 These two factors allowed us to easily create a website that matched with our intended goals for the website.
 
 # Popularity
-Due to being a default WordPress theme, the 2020 theme has likely been used by many users due to it's ease of use. Another reason may also be because it is a free theme that all WordPress users have access to.
+Due to being a default WordPress theme, the 2020 theme has likely been used by many users due to it's ease of use. Another reason may also be because it is a free theme that all WordPress users have access to. 400,000+ Active Installations and 4.5/5 stars on Wordpress.
 
 # URL Link
 https://wordpress.org/themes/twentytwenty/ 
