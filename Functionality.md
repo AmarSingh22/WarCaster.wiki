@@ -22,7 +22,9 @@ Another query to only output the schools to use as links to the classes section.
 
 # User Roles
 Wiki Contributor - Adds the spells, subclasses, feats.
+
 Judges - Looks at the valid competitors for the competition and chooses the winner.
+
 Pagers - Adds and edits pages to the website, usually if more whitepages are developed
 
 # Search
